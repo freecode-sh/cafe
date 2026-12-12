@@ -1,0 +1,37 @@
+{
+  "template": {
+    "slug": "cafe",
+    "title": "Cherry Hour",
+    "kind": "Café website",
+    "description": "Create a neighborhood café website with a filterable menu and a tray guests can show at the counter.",
+    "overview": {
+      "about": "Create a neighborhood café website with a filterable menu and a tray guests can show at the counter. Edit the plain HTML, CSS and JavaScript without a build step.",
+      "includes": [
+        "Coffee, tea and pastry menus",
+        "Quantity controls and a running subtotal",
+        "Opening hours and directions"
+      ]
+    },
+    "tags": [
+      "Website",
+      "Food"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Cherry Hour cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Cherry Hour on desktop"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Cherry Hour on mobile"
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

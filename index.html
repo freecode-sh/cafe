@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cherry Hour · Coffee & pastries</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="menu.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home">
+        <svg viewBox="0 0 62 54" width="48" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 36 Q29 24 30 4 Q44 16 45 38"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="3"
+          />
+          <path d="M31 6Q45 -3 60 11Q46 19 31 6" />
+          <circle cx="13" cy="40" r="12" />
+          <circle cx="46" cy="40" r="13" />
+          <path
+            d="M6 40Q6 35 11 34M39 40Q39 35 44 34"
+            stroke="#fff4e1"
+            stroke-width="2"
+            fill="none"
+          />
+        </svg>
+        Cherry Hour</a
+      >
+      <nav><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+      <button id="slip">Your tray (<span id="count">0</span>)</button>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="intro">
+          <small>Neighborhood coffee shop</small>
+          <h1>Cherry<br /><i>Hour</i></h1>
+          <p>
+            Espresso, flaky pastries and a sunny corner<br />
+            in Portland’s Alberta Arts District.
+          </p>
+          <a class="button" href="#menu">Explore the menu <span>↓</span></a>
+        </div>
+        <figure>
+          <img
+            src="counter.webp"
+            alt="A cherry red coffee cup catching sunlight on the espresso bar"
+          />
+          <figcaption>Open daily<br /><em>7 – 4</em></figcaption>
+        </figure>
+      </section>
+      <section id="menu">
+        <div class="title">
+          <h2>At the counter</h2>
+          <small>Prices in USD</small>
+        </div>
+        <div class="tabs" aria-label="Menu categories"></div>
+        <div class="items"></div>
+      </section>
+      <section id="visit">
+        <h2>Come on by.</h2>
+        <p>NE Alberta St & 22nd Ave<br />Portland, Oregon</p>
+        <p>Every day<br />7 am – 4 pm</p>
+        <a href="https://maps.google.com/?q=NE+Alberta+St+and+NE+22nd+Ave+Portland+OR"
+          >Directions ↗</a
+        >
+      </section>
+    </main>
+    <dialog aria-labelledby="tray-title">
+      <form method="dialog"><button aria-label="Close tray">×</button></form>
+      <h2 id="tray-title">Your tray</h2>
+      <p>Show this list at the counter to order and pay. Nothing is sent online.</p>
+      <div class="receipt"></div>
+      <div class="title"><b>Subtotal</b><strong id="subtotal">$0</strong></div>
+      <button id="clear">Clear tray</button>
+    </dialog>
+  </body>
+</html>
