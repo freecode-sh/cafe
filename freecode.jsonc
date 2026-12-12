@@ -2,10 +2,10 @@
   "template": {
     "slug": "cafe",
     "title": "Cherry Hour",
-    "kind": "Café website",
+    "kind": "Café and coffee shop website",
     "description": "Create a neighborhood café website with a filterable menu and a tray guests can show at the counter.",
     "overview": {
-      "about": "Create a neighborhood café website with a filterable menu and a tray guests can show at the counter. Edit the plain HTML, CSS and JavaScript without a build step.",
+      "about": "Turn Cherry Hour into a coffee shop site with a mobile menu, hours and directions. Start with the prices in menu.js, then replace the sample shop details and counter photo. Each guest can build a tray and show it to the barista.",
       "includes": [
         "Coffee, tea and pastry menus",
         "Quantity controls and a running subtotal",
@@ -13,8 +13,9 @@
       ]
     },
     "tags": [
-      "Website",
-      "Food"
+      "Websites",
+      "Food",
+      "Small business"
     ],
     "cover": {
       "path": "docs/art/cover.webp",
@@ -23,11 +24,25 @@
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Cherry Hour on desktop"
+        "caption": "Cherry Hour on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Cherry Hour on mobile"
+        "caption": "Cherry Hour on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can customers order coffee online?",
+        "answer": "The tray calculates a subtotal in the browser. It resets on reload. Connect an ordering service to take payments or send orders to staff."
       }
     ]
   },
